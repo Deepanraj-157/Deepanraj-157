@@ -1,4 +1,3 @@
-```md
 # Hi there 👋 It's me Deepan Raj
 
 ### Aspiring Java Backend / Full Stack Developer
